@@ -1,0 +1,243 @@
+{
+  "name": "architecture-intelligence-mcp-server",
+  "version": "1.0.0",
+  "description": "Advanced architectural intelligence MCP server for pattern recognition, decision support, and organizational learning",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "configure-sources": "node scripts/configure-sources.js",
+    "init-memory": "node scripts/init-memory.js",
+    "learn-historical": "node scripts/learn-historical.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "build": "tsc"
+  },
+  "keywords": [
+    "mcp",
+    "architecture",
+    "intelligence",
+    "patterns",
+    "organizational-learning",
+    "decision-support"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "zod": "^3.22.0",
+    "lodash": "^4.17.21",
+    "axios": "^1.6.0",
+    "sqlite3": "^5.1.6",
+    "vector-db": "^2.1.0",
+    "ml-matrix": "^6.10.0",
+    "natural": "^6.12.0",
+    "compromise": "^14.10.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/lodash": "^4.14.0",
+    "jest": "^29.7.0",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/20230011612_EYGS/copilot-dev-template.git",
+    "directory": ".github/copilot/mcp-servers/architecture-intelligence"
+  },
+  "mcp": {
+    "name": "architecture-intelligence",
+    "description": "Advanced architectural intelligence for enterprise architecture packages",
+    "version": "1.0.0",
+    "capabilities": [
+      "pattern-recognition",
+      "decision-memory",
+      "quality-assessment",
+      "predictive-analysis",
+      "organizational-learning",
+      "anti-pattern-detection"
+    ],
+    "tools": [
+      {
+        "name": "analyze_patterns",
+        "description": "Analyze architectural patterns from organizational history",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "domain": {
+              "type": "string",
+              "description": "Business domain (e.g., ecommerce, healthcare, fintech)"
+            },
+            "technology": {
+              "type": "string",
+              "description": "Technology focus (e.g., microservices, event-driven, api)"
+            },
+            "scale": {
+              "type": "string",
+              "description": "Scale requirements (e.g., startup, enterprise, global)"
+            },
+            "constraints": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Specific constraints or requirements"
+            }
+          },
+          "required": ["domain"]
+        }
+      },
+      {
+        "name": "assess_quality",
+        "description": "Assess architecture quality against organizational standards",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "architecture": {
+              "type": "object",
+              "description": "Architecture definition to assess"
+            },
+            "context": {
+              "type": "object",
+              "description": "Project context and requirements"
+            },
+            "metrics": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Specific quality metrics to evaluate"
+            }
+          },
+          "required": ["architecture"]
+        }
+      },
+      {
+        "name": "predict_outcomes",
+        "description": "Predict potential outcomes and risks for architectural decisions",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "decisions": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              },
+              "description": "Architectural decisions to analyze"
+            },
+            "context": {
+              "type": "object",
+              "description": "Project and organizational context"
+            },
+            "timeframe": {
+              "type": "string",
+              "description": "Prediction timeframe (e.g., 6months, 1year, 3years)"
+            }
+          },
+          "required": ["decisions"]
+        }
+      },
+      {
+        "name": "recommend_improvements",
+        "description": "Recommend specific improvements based on organizational learnings",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "current_architecture": {
+              "type": "object",
+              "description": "Current architecture to improve"
+            },
+            "goals": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Improvement goals (e.g., performance, maintainability, security)"
+            },
+            "constraints": {
+              "type": "object",
+              "description": "Constraints for improvements (time, budget, team)"
+            }
+          },
+          "required": ["current_architecture", "goals"]
+        }
+      },
+      {
+        "name": "remember_decision",
+        "description": "Store architectural decision for organizational learning",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "decision": {
+              "type": "object",
+              "description": "Architectural decision record"
+            },
+            "context": {
+              "type": "object",
+              "description": "Decision context and rationale"
+            },
+            "tags": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Tags for categorization and retrieval"
+            }
+          },
+          "required": ["decision", "context"]
+        }
+      },
+      {
+        "name": "query_memory",
+        "description": "Query organizational memory for relevant architectural knowledge",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "description": "Natural language query for architectural knowledge"
+            },
+            "filters": {
+              "type": "object",
+              "description": "Filters for domain, technology, scale, timeframe"
+            },
+            "limit": {
+              "type": "number",
+              "description": "Maximum number of results to return",
+              "default": 10
+            }
+          },
+          "required": ["query"]
+        }
+      }
+    ],
+    "resources": [
+      {
+        "uri": "memory://organizational-patterns",
+        "name": "Organizational Patterns",
+        "description": "Repository of successful architectural patterns within the organization"
+      },
+      {
+        "uri": "memory://decisions",
+        "name": "Architectural Decisions",
+        "description": "Historical architectural decisions and their outcomes"
+      },
+      {
+        "uri": "memory://anti-patterns",
+        "name": "Anti-patterns",
+        "description": "Known problematic patterns to avoid"
+      },
+      {
+        "uri": "memory://quality-metrics",
+        "name": "Quality Metrics",
+        "description": "Organizational quality standards and benchmarks"
+      }
+    ]
+  }
+}

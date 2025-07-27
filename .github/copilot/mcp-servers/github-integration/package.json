@@ -1,0 +1,276 @@
+{
+  "name": "github-integration-mcp-server",
+  "version": "1.0.0",
+  "description": "GitHub organizational intelligence MCP server for pattern analysis, team expertise mapping, and code quality insights",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "analyze": "node scripts/analyze-organization.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "build": "tsc"
+  },
+  "keywords": [
+    "mcp",
+    "github",
+    "organization",
+    "patterns",
+    "team-expertise",
+    "code-quality"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "@octokit/rest": "^20.0.2",
+    "@octokit/graphql": "^7.0.2",
+    "@octokit/auth-app": "^6.0.1",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "zod": "^3.22.0",
+    "lodash": "^4.17.21",
+    "axios": "^1.6.0",
+    "sqlite3": "^5.1.6",
+    "node-cache": "^5.1.2",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/lodash": "^4.14.0",
+    "jest": "^29.7.0",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/20230011612_EYGS/copilot-dev-template.git",
+    "directory": ".github/copilot/mcp-servers/github-integration"
+  },
+  "mcp": {
+    "name": "github-integration",
+    "description": "GitHub organizational intelligence for architecture package generation",
+    "version": "1.0.0",
+    "capabilities": [
+      "repository-analysis",
+      "pattern-extraction",
+      "team-expertise",
+      "code-quality",
+      "organizational-standards",
+      "collaboration-intelligence"
+    ],
+    "tools": [
+      {
+        "name": "analyze_repositories",
+        "description": "Analyze organizational repositories for patterns and standards",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "organization": {
+              "type": "string",
+              "description": "GitHub organization name"
+            },
+            "filters": {
+              "type": "object",
+              "properties": {
+                "languages": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "topics": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "created_after": {
+                  "type": "string",
+                  "format": "date"
+                }
+              }
+            },
+            "analysis_type": {
+              "type": "string",
+              "enum": ["patterns", "quality", "structure", "dependencies"],
+              "description": "Type of analysis to perform"
+            }
+          },
+          "required": ["organization"]
+        }
+      },
+      {
+        "name": "map_team_expertise",
+        "description": "Map team expertise and technology proficiency",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "organization": {
+              "type": "string",
+              "description": "GitHub organization name"
+            },
+            "team": {
+              "type": "string",
+              "description": "Specific team to analyze (optional)"
+            },
+            "technologies": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Technologies to analyze expertise for"
+            },
+            "timeframe": {
+              "type": "string",
+              "description": "Timeframe for analysis (e.g., '6months', '1year')",
+              "default": "1year"
+            }
+          },
+          "required": ["organization"]
+        }
+      },
+      {
+        "name": "extract_standards",
+        "description": "Extract coding and architecture standards from repositories",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "organization": {
+              "type": "string",
+              "description": "GitHub organization name"
+            },
+            "repository": {
+              "type": "string",
+              "description": "Specific repository to analyze (optional)"
+            },
+            "standard_types": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["coding", "architecture", "api", "testing", "documentation"]
+              },
+              "description": "Types of standards to extract"
+            }
+          },
+          "required": ["organization"]
+        }
+      },
+      {
+        "name": "analyze_code_quality",
+        "description": "Analyze code quality metrics and patterns across the organization",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "organization": {
+              "type": "string",
+              "description": "GitHub organization name"
+            },
+            "metrics": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["complexity", "coverage", "duplication", "maintainability", "security"]
+              },
+              "description": "Quality metrics to analyze"
+            },
+            "repositories": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Specific repositories to analyze (optional)"
+            }
+          },
+          "required": ["organization"]
+        }
+      },
+      {
+        "name": "find_patterns",
+        "description": "Find architectural and design patterns in organizational code",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "organization": {
+              "type": "string",
+              "description": "GitHub organization name"
+            },
+            "pattern_types": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["architectural", "design", "integration", "deployment", "testing"]
+              },
+              "description": "Types of patterns to find"
+            },
+            "domain": {
+              "type": "string",
+              "description": "Business domain to focus on (e.g., 'ecommerce', 'fintech')"
+            },
+            "technology": {
+              "type": "string",
+              "description": "Technology stack to focus on"
+            }
+          },
+          "required": ["organization"]
+        }
+      },
+      {
+        "name": "get_collaboration_insights",
+        "description": "Get insights into team collaboration patterns and workflows",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "organization": {
+              "type": "string",
+              "description": "GitHub organization name"
+            },
+            "team": {
+              "type": "string",
+              "description": "Specific team to analyze (optional)"
+            },
+            "insights": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["review-patterns", "contribution-flow", "knowledge-sharing", "decision-making"]
+              },
+              "description": "Types of collaboration insights to generate"
+            }
+          },
+          "required": ["organization"]
+        }
+      }
+    ],
+    "resources": [
+      {
+        "uri": "github://repositories",
+        "name": "Repositories",
+        "description": "Access to organizational repository data and analysis"
+      },
+      {
+        "uri": "github://teams",
+        "name": "Teams",
+        "description": "Team structure and expertise mapping"
+      },
+      {
+        "uri": "github://patterns",
+        "name": "Code Patterns",
+        "description": "Extracted architectural and design patterns"
+      },
+      {
+        "uri": "github://quality",
+        "name": "Quality Metrics",
+        "description": "Code quality metrics and benchmarks"
+      },
+      {
+        "uri": "github://standards",
+        "name": "Standards",
+        "description": "Organizational coding and architecture standards"
+      }
+    ]
+  }
+}

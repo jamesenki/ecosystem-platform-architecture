@@ -1,0 +1,88 @@
+MIT License
+
+Copyright (c) 2024 AI-Powered Architecture Development Template
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Additional Terms for Enterprise Use
+
+While this software is provided under the MIT License, enterprises using this template are encouraged to:
+
+1. **Attribution**: Maintain attribution to the original template in derived works
+2. **Community Contribution**: Share improvements back to the community when possible
+3. **Responsible Use**: Ensure AI-generated code and architectures are properly reviewed
+4. **Security Compliance**: Implement appropriate security measures for generated systems
+
+## Third-Party Components
+
+This template may include or reference third-party components with their own licenses:
+
+### GitHub Copilot
+- **License**: Subject to GitHub's Terms of Service
+- **Usage**: AI prompts designed for use with GitHub Copilot
+- **Reference**: https://github.com/features/copilot
+
+### Model Context Protocol (MCP)
+- **License**: MIT License (Anthropic)
+- **Usage**: MCP servers for enhanced AI capabilities
+- **Reference**: https://github.com/modelcontextprotocol
+
+### VS Code Extensions
+- **License**: Various (see individual extension licenses)
+- **Usage**: Template optimized for VS Code development environment
+- **Reference**: https://marketplace.visualstudio.com/
+
+## Documentation License
+
+The documentation in this template (including guides, references, and examples) is licensed under:
+
+**Creative Commons Attribution 4.0 International License (CC BY 4.0)**
+
+You are free to:
+- **Share**: Copy and redistribute the material in any medium or format
+- **Adapt**: Remix, transform, and build upon the material for any purpose
+
+Under the following terms:
+- **Attribution**: Give appropriate credit, provide a link to the license, and indicate if changes were made
+
+## AI-Generated Content Notice
+
+This template includes AI-generated prompts and examples. Users should:
+
+1. **Review Generated Code**: Always review AI-generated code before production use
+2. **Validate Architectures**: Ensure AI-generated architectures meet specific requirements
+3. **Security Assessment**: Conduct security reviews of generated systems
+4. **Compliance Check**: Verify compliance with organizational standards
+
+## Warranty Disclaimer
+
+THE SOFTWARE AND DOCUMENTATION ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE AUTHORS AND COPYRIGHT HOLDERS DISCLAIM ALL LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OF THIS SOFTWARE.
+
+## Contact Information
+
+For questions about licensing or permissions:
+- **Issues**: Open a GitHub issue for license-related questions
+- **Enterprise Licensing**: Contact maintainers for enterprise licensing discussions
+- **Contributions**: See CONTRIBUTING.md for contribution guidelines and licensing
+
+---
+
+*This license applies to the AI-Powered Architecture Development Template and all associated documentation, prompts, tools, and examples unless otherwise specified.*
