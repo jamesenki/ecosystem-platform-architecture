@@ -24,7 +24,7 @@ As an **Architect**, you can now leverage AI to transform your platform requirem
 - **Deploy and Enable**: Make available to development teams
 
 ### **What AI Will Create for You**
-Following our comprehensive [20-Category Definition of Done](ARCHITECTURE_PACKAGE_DEFINITION_OF_DONE.md), AI will generate:
+Following our comprehensive [20-Category Definition of Done](./ARCHITECTURE_PACKAGE_DEFINITION_OF_DONE.md), AI will generate:
 
 #### **🏗️ Complete Architecture Foundation (Categories 1-4)**
 - **Domain-Driven Design Artifacts**: Bounded context maps, domain models, ubiquitous language, event storming results
@@ -127,7 +127,7 @@ Product Brief:
 5. **Configure Integrations**: Set up enterprise system connections
 
 **Complete Package Generated:**
-Following our comprehensive [Architecture Package Definition of Done](ARCHITECTURE_PACKAGE_DEFINITION_OF_DONE.md), AI will create:
+Following our comprehensive [Architecture Package Definition of Done](./ARCHITECTURE_PACKAGE_DEFINITION_OF_DONE.md), AI will create:
 
 - **🏗️ Core Architecture**: DDD artifacts, C4 diagrams, data & integration architecture
 - **🔒 Security & Compliance**: Threat models, compliance frameworks, audit trails  
@@ -439,10 +439,10 @@ Start with Method 1 (Product Brief Analysis) and see how AI can revolutionize yo
 
 ## 📚 Reference Documentation
 
-- **[Architecture Package Definition of Done](ARCHITECTURE_PACKAGE_DEFINITION_OF_DONE.md)**: Complete 20-category deliverable checklist
-- **[AI Command Reference](AI_COMMAND_REFERENCE.md)**: Ready-to-use commands for package generation
-- **[Developer Guide](DEVELOPER_GUIDE.md)**: How developers use the generated packages
-- **[GitHub Setup Guide](GITHUB_SETUP_GUIDE.md)**: Repository deployment options
+- **[Architecture Package Definition of Done](./ARCHITECTURE_PACKAGE_DEFINITION_OF_DONE.md)**: Complete 20-category deliverable checklist
+- **[AI Command Reference](./AI_COMMAND_REFERENCE.md)**: Ready-to-use commands for package generation
+- **[Developer Guide](./DEVELOPER_GUIDE.md)**: How developers use the generated packages
+- **[GitHub Setup Guide](./GITHUB_SETUP.md)**: Repository deployment options
 
 ---
 

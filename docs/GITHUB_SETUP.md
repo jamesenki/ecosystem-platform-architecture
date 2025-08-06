@@ -34,7 +34,7 @@ This guide provides step-by-step instructions for setting up your Copilot Archit
    winget install --id GitHub.cli
    
    # Refresh PATH (restart terminal or use)
-   $env:PATH = [System.Environment]::GetEnvironmentVariable("PATH","Machine") + ";" + [System.Environment]::GetEnvironmentVariable("PATH","User")
+   $env:PATH = **System.Environment**::GetEnvironmentVariable("PATH","Machine") + ";" + **System.Environment**::GetEnvironmentVariable("PATH","User")
    ```
 
 2. **Authenticate with GitHub**
@@ -270,7 +270,7 @@ Add these badges to your README:
    # Using the Template
    1. Click "Use this template"
    2. Name your new repository
-   3. Follow the [Architect's Guide](docs/ARCHITECT_GUIDE.md) or [Developer's Guide](docs/DEVELOPER_GUIDE.md)
+   3. Follow the [Architect's Guide](./ARCHITECT_GUIDE.md) or [Developer's Guide](./DEVELOPER_GUIDE.md)
    4. Customize for your domain
    ```
 

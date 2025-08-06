@@ -162,7 +162,7 @@ Requirements: [paste your specific requirements]
 
 **For each phase:**
 ```
-@workspace Execute Phase [N]: [phase name]
+@workspace Execute Phase **N**: [phase name]
 
 Please:
 1. List the specific issues/tasks for this phase

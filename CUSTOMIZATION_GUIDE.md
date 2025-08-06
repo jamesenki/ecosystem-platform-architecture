@@ -587,9 +587,9 @@ Cloud Infrastructure MCP:
 ## 📞 Support and Resources
 
 ### **Documentation**
-- [Template Overview](README.md)
+- [Template Overview](./README.md)
 - [Developer Usage Guide](DEVELOPER_USAGE_GUIDE.md)
-- [Component Reference](COMPONENT_REFERENCE.md)
+- [Component Reference](./docs/COMPONENT_REFERENCE.md)
 - [Best Practices](BEST_PRACTICES.md)
 
 ### **Community**

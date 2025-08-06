@@ -99,8 +99,8 @@ Enterprise system connectivity:
 ### **🏗️ For Architects: AI-Powered Architecture Package Creation**
 Transform your platform vision into complete architecture packages with AI assistance.
 
-1. **[📖 Read the Architect's Guide](./docs/ARCHITECT_GUIDE.md)** - AI-powered package generation
-2. **[⚡ Use AI Command Reference](./docs/AI_COMMAND_REFERENCE.md)** - Ready-to-use generation commands
+1. **[📖 Read the Architect's Guide](./ARCHITECT_GUIDE.md)** - AI-powered package generation
+2. **[⚡ Use AI Command Reference](./AI_COMMAND_REFERENCE.md)** - Ready-to-use generation commands
 3. **Describe Your Platform**: Provide product brief or detailed requirements
 4. **AI Generates Package**: Complete 31+ component customization automatically
 5. **Review and Deploy**: Validate and make available to teams
@@ -110,7 +110,7 @@ Transform your platform vision into complete architecture packages with AI assis
 #### **👨‍💻 For Developers: Building Solutions**
 Use architect-created packages to rapidly build production solutions or demos.
 
-1. **[📖 Read the Developer's Guide](./docs/DEVELOPER_GUIDE.md)**
+1. **[📖 Read the Developer's Guide](./DEVELOPER_GUIDE.md)**
 2. **Access Architecture Package**: Clone or use template from your architecture team
 3. **Generate Platform**: Use AI-powered tools to create your solution
 4. **Deploy and Iterate**: Build, test, and refine your platform
@@ -122,9 +122,9 @@ Use architect-created packages to rapidly build production solutions or demos.
 ## 📚 Documentation Guide
 
 ### **📋 Core Documentation**
-- **[Architect's Guide](./docs/ARCHITECT_GUIDE.md)** - AI-powered architecture package creation
-- **[AI Command Reference](./docs/AI_COMMAND_REFERENCE.md)** - Ready-to-use AI generation commands
-- **[Developer's Guide](./docs/DEVELOPER_GUIDE.md)** - Step-by-step development workflow
+- **[Architect's Guide](./ARCHITECT_GUIDE.md)** - AI-powered architecture package creation
+- **[AI Command Reference](./AI_COMMAND_REFERENCE.md)** - Ready-to-use AI generation commands
+- **[Developer's Guide](./DEVELOPER_GUIDE.md)** - Step-by-step development workflow
 - **[AI Transformation Summary](./docs/AI_TRANSFORMATION_SUMMARY.md)** - Overview of AI-powered improvements
 - **[Component Reference](./docs/COMPONENT_REFERENCE.md)** - Detailed component documentation
 - **[GitHub Setup Guide](./docs/GITHUB_SETUP.md)** - Repository setup instructions for https://github.com/20230011612_EYGS/
@@ -134,12 +134,12 @@ Use architect-created packages to rapidly build production solutions or demos.
 - **[Prompt System Guide](./docs/PROMPT_SYSTEM_GUIDE.md)** - Using and customizing AI prompts
 - **[Toolkit Reference](./docs/TOOLKIT_REFERENCE.md)** - Specialized development toolkits
 - **[Mode System Guide](./docs/MODE_SYSTEM_GUIDE.md)** - Context-aware development modes
-- **[Integration Guide](./docs/INTEGRATION_GUIDE.md)** - Enterprise system integration
+- **[Integration Guide](./INTEGRATION_GUIDE.md)** - Enterprise system integration
 
 ### **🎯 Domain Examples**
-- **[E-commerce Example](./docs/examples/ECOMMERCE_EXAMPLE.md)** - Marketplace platform implementation
-- **[Healthcare Example](./docs/examples/HEALTHCARE_EXAMPLE.md)** - Patient management system
-- **[FinTech Example](./docs/examples/FINTECH_EXAMPLE.md)** - Financial services platform
+- **[E-commerce Example](./docs/examples/ecommerce-example.md)** - Marketplace platform implementation
+- **[Healthcare Example](./docs/examples/healthcare-example.md)** - Patient management system
+- **[FinTech Example](./docs/examples/fintech-example.md)** - Financial services platform
 
 ---
 

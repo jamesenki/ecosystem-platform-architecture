@@ -14,32 +14,32 @@ Use this for complete architecture package generation from a product brief:
 @workspace Use the architecture package generator to create a complete architecture package following the 20-category definition of done.
 
 Product Brief:
-[Project Name]: Your platform name
-[Domain]: Industry/business area (e.g., E-commerce, Healthcare, FinTech)
-[Platform Type]: Type of platform (e.g., Customer Portal, Marketplace, Analytics Dashboard)
+**Project Name**: Your platform name
+**Domain**: Industry/business area (e.g., E-commerce, Healthcare, FinTech)
+**Platform Type**: Type of platform (e.g., Customer Portal, Marketplace, Analytics Dashboard)
 
-[Primary Users]:
+**Primary Users**:
 - User Type 1 (e.g., Customers, Patients, Traders)
 - User Type 2 (e.g., Administrators, Doctors, Analysts)
 
-[Key Features]:
+**Key Features**:
 - Feature 1 (e.g., User authentication and profiles)
 - Feature 2 (e.g., Real-time notifications)
 - Feature 3 (e.g., Payment processing)
 
-[Enterprise Integrations]:
+**Enterprise Integrations**:
 - System 1 (e.g., Salesforce CRM)
 - System 2 (e.g., SAP ERP)
 
-[Technology Preferences]:
+**Technology Preferences**:
 - Frontend: [Framework preference]
 - Backend: [Technology stack]
 - Database: [Database choice]
 
-[Compliance Requirements]:
+**Compliance Requirements**:
 - [Regulatory standards needed]
 
-[Performance Requirements]:
+**Performance Requirements**:
 - Expected Users: [Concurrent user count]
 - Response Time: [Performance targets]
 - Availability: [Uptime requirements]
@@ -78,11 +78,11 @@ Adapt this for our new [Domain] platform with these changes:
 @workspace Generate a comprehensive e-commerce architecture package following the 20-category definition of done.
 
 Product Brief:
-[Project Name]: [Your e-commerce platform name]
-[Domain]: E-commerce/Retail
-[Platform Type]: B2C/B2B Marketplace
+**Project Name**: [Your e-commerce platform name]
+**Domain**: E-commerce/Retail
+**Platform Type**: B2C/B2B Marketplace
 
-[Key Features]:
+**Key Features**:
 - Product catalog and search
 - Shopping cart and checkout
 - Payment processing
@@ -90,17 +90,17 @@ Product Brief:
 - Customer reviews and ratings
 - Inventory management
 
-[Enterprise Integrations]:
+**Enterprise Integrations**:
 - Payment gateway (Stripe/PayPal)
 - Inventory management system
 - CRM system
 - Analytics platform
 
-[Compliance Requirements]:
+**Compliance Requirements**:
 - PCI DSS for payment processing
 - GDPR for customer data
 
-[Performance Requirements]:
+**Performance Requirements**:
 - 10,000+ concurrent users during peak
 - <200ms page load times
 - 99.9% uptime
@@ -111,11 +111,11 @@ Product Brief:
 @workspace Generate a comprehensive healthcare architecture package following the 20-category definition of done.
 
 Product Brief:
-[Project Name]: [Your healthcare platform name]
-[Domain]: Healthcare
-[Platform Type]: Patient Portal/Clinical Management
+**Project Name**: [Your healthcare platform name]
+**Domain**: Healthcare
+**Platform Type**: Patient Portal/Clinical Management
 
-[Key Features]:
+**Key Features**:
 - Patient registration and profiles
 - Appointment scheduling
 - Electronic health records (EHR)
@@ -123,18 +123,18 @@ Product Brief:
 - Prescription management
 - Insurance verification
 
-[Enterprise Integrations]:
+**Enterprise Integrations**:
 - EHR system (Epic/Cerner)
 - Insurance verification services
 - Pharmacy systems
 - Lab result systems
 
-[Compliance Requirements]:
+**Compliance Requirements**:
 - HIPAA compliance
 - Patient data protection
 - Audit trail requirements
 
-[Performance Requirements]:
+**Performance Requirements**:
 - 50,000+ registered patients
 - <100ms API response times
 - 99.95% uptime
@@ -145,11 +145,11 @@ Product Brief:
 @workspace Generate a comprehensive financial services architecture package following the 20-category definition of done.
 
 Product Brief:
-[Project Name]: [Your fintech platform name]
-[Domain]: Financial Services
-[Platform Type]: Trading/Banking/Investment Platform
+**Project Name**: [Your fintech platform name]
+**Domain**: Financial Services
+**Platform Type**: Trading/Banking/Investment Platform
 
-[Key Features]:
+**Key Features**:
 - Account management
 - Transaction processing
 - Real-time market data
@@ -157,18 +157,18 @@ Product Brief:
 - Compliance reporting
 - Portfolio management
 
-[Enterprise Integrations]:
+**Enterprise Integrations**:
 - Core banking systems
 - Market data providers
 - Regulatory reporting systems
 - KYC/AML services
 
-[Compliance Requirements]:
+**Compliance Requirements**:
 - SOX compliance
 - Financial regulations (SEC, FINRA)
 - Anti-money laundering (AML)
 
-[Performance Requirements]:
+**Performance Requirements**:
 - <10ms transaction processing
 - 100,000+ concurrent users
 - 99.99% uptime
@@ -179,11 +179,11 @@ Product Brief:
 @workspace Generate a comprehensive manufacturing IoT architecture package following the 20-category definition of done.
 
 Product Brief:
-[Project Name]: [Your IoT platform name]
-[Domain]: Manufacturing/Industrial IoT
-[Platform Type]: Industrial Management/Monitoring
+**Project Name**: [Your IoT platform name]
+**Domain**: Manufacturing/Industrial IoT
+**Platform Type**: Industrial Management/Monitoring
 
-[Key Features]:
+**Key Features**:
 - Device management and monitoring
 - Real-time data collection
 - Predictive maintenance
@@ -191,18 +191,18 @@ Product Brief:
 - Quality control
 - Supply chain integration
 
-[Enterprise Integrations]:
+**Enterprise Integrations**:
 - SCADA systems
 - MES (Manufacturing Execution Systems)
 - ERP systems
 - Maintenance management systems
 
-[Compliance Requirements]:
+**Compliance Requirements**:
 - Industrial safety standards
 - Data security regulations
 - Environmental compliance
 
-[Performance Requirements]:
+**Performance Requirements**:
 - 10,000+ connected devices
 - Real-time data processing (<1s)
 - 99.9% uptime
